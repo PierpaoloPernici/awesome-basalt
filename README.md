@@ -11,6 +11,8 @@
 
 Tools, tuning guides, and client integrations for [Basalt](https://github.com/jesdga95/basalt), a local inference engine optimized for NVIDIA Blackwell. Find a launcher, tune a model pack, or connect a coding agent to a running server.
 
+Entries marked **Official** are maintained by the Basalt project.
+
 ## Contents
 
 - [Desktop & terminal](#desktop--terminal)
@@ -21,7 +23,7 @@ Tools, tuning guides, and client integrations for [Basalt](https://github.com/je
 
 ## Desktop & terminal
 
-- [Basalt Desktop](https://github.com/jesdga95/basalt-desktop) - Install and configure Basalt, then chat with a local or remote engine from macOS, Windows or Linux.
+- [Basalt Desktop](https://github.com/jesdga95/basalt-desktop) - **Official.** Install and configure Basalt, then chat with a local or remote engine from macOS, Windows or Linux.
 
 Two projects use the name **Basalt Launcher**. Check the owner before installing.
 
@@ -34,11 +36,11 @@ Two projects use the name **Basalt Launcher**. Check the owner before installing
 ## Tuning
 
 - [Basalt Forge](https://github.com/giveen/Basalt.Forge) - Estimate a profile for your hardware or benchmark several configurations for the same pack on Linux or Windows.
-- [GPU planning guide](https://github.com/jesdga95/basalt/blob/main/docs/configuration/gpus.md) - Check what fits with `--gpu-plan` before loading weights. Use the same GPU order, context and KV format you intend to serve.
+- [GPU planning guide](https://github.com/jesdga95/basalt/blob/main/docs/configuration/gpus.md) - **Official.** Check what fits with `--gpu-plan` before loading weights. Use the same GPU order, context and KV format you intend to serve.
 - [Qwen4-35B-A3B NVFP4 recipes](https://github.com/aktor-lab/Qwen4-Basalt-NVFP4) - Benchmarked recipes and pinned engine builds for running Qwen4-35B-A3B NVFP4 on Blackwell GPUs from 16 GB cards to a DGX Spark.
 - [Qwen4 language fix](https://github.com/yi-sudo/qwen4-langfix-basalt) - Patch for Basalt v0.7.0 that reduces cross-language token leakage in Qwen4-35B-A3B answers, with measured leak and accuracy results.
 - [DGX Spark Qwen4 recipe](https://github.com/Blackwellboy/qwen4-be-spark) - Benchmarked single-DGX Spark setup for Qwen4-35B-A3B with Basalt patches, a DFlash2 drafter pack and tuning notes.
-- [Community runs](https://basaltllm.com/community/) - Compare benchmark runs from other users and submit your own with `basalt-bench --community`.
+- [Community runs](https://basaltllm.com/community/) - **Official.** Compare benchmark runs from other users and submit your own with `basalt-bench --community`.
 
 ## Coding agents
 
