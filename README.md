@@ -1,5 +1,14 @@
 # Awesome Basalt [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
+<p align="center">
+  <a href="https://basaltllm.com/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jesdga95/basalt/main/assets/basalt-lockup-dark.png">
+      <img src="https://raw.githubusercontent.com/jesdga95/basalt/main/assets/basalt-lockup-light.png" alt="Basalt" width="360">
+    </picture>
+  </a>
+</p>
+
 Tools, tuning guides, and client integrations for [Basalt](https://github.com/jesdga95/basalt), a local inference engine optimized for NVIDIA Blackwell. Find a launcher, tune a model pack, or connect a coding agent to a running server.
 
 ## Contents
