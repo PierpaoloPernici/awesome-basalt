@@ -50,6 +50,7 @@ Two projects use the name **pi-basalt**. Check the owner before installing.
 - [aimenux/pi-basalt](https://github.com/aimenux/pi-basalt) - Keeps a single model alias in Pi or Oh My Pi in sync when the serving model changes, including its context and image support.
 - [pi-gpu-handoff](https://github.com/bilbo290/pi-gpu-handoff) - Lets a Pi session release Basalt's GPU for ComfyUI or another job on single-GPU Linux machines. It can unload the model; avoid shared servers.
 - [llama-sync](https://github.com/mattzink/llama-sync) - OpenCode V2 plugin that keeps a live Basalt model inventory with limits, capabilities and reasoning variants, without editing opencode.jsonc.
+- [opencode-basalt](https://github.com/indicozy/opencode-basalt) - OpenCode V2 plugin for Linux and Windows that finds a running Basalt server and adds its models, with context limits, thinking levels and image support. Requires OpenCode 2.2.6 or newer.
 
 ## Client setup
 
